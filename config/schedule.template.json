@@ -1,0 +1,7 @@
+{
+  "note": "Optional. Leave empty to run only when asked.",
+  "weekly_checks": [
+    {"skill": "renewal-watch", "day": "<day>", "time": "<HH:MM>"},
+    {"skill": "revenue-roll-up", "day": "<day>", "time": "<HH:MM>"}
+  ]
+}

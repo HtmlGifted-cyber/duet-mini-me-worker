@@ -1,0 +1,25 @@
+{
+  "worker_name": "Helper Worker",
+  "owner_label": "<your name or business label>",
+  "ecosystems": ["<ecosystem name 1>"],
+  "enabled_skills": [
+    "ledger-messenger",
+    "laptop-handoff",
+    "ecosystem-post-check",
+    "welcome-back-brief",
+    "revenue-roll-up",
+    "renewal-watch",
+    "reader-chat-triage",
+    "app-release-checklist",
+    "department-handoff-tracker",
+    "book-promo-planner"
+  ],
+  "connections": {
+    "spreadsheet_ledger": "<connect your own sheet, or leave blank>",
+    "email_inbox": "",
+    "publishing_accounts": [],
+    "laptop_transport": ""
+  },
+  "approval_mode": "ask-every-time",
+  "report_format": "done-and-proven, claimed-not-checked, next-step"
+}
